@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+defense_questions.md
+data/raw/*.csv
+data/processed/*.csv
+presentation_plan.md
+
+*.log
